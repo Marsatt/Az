@@ -38,11 +38,12 @@ DOMAIN, apple-finance.query.yahoo.com
 #苹果公司的推送通知服务（Apple Push Notification service, APNs）的一部分。
 DOMAIN-SUFFIX, push.apple.com
 
-#天氣預報正常顯示
-DOMAIN, weather-analytics-events.apple.com
+# - DigiCert 的证书检查服务器。DigiCert 是个发证书的大公司，很多网站、包括苹果的一些服务，证书就是它发的，所以要找它查。
 DOMAIN, ocsp.digicert.com
+# - 苹果自己的证书检查服务器，查苹果自己发的证书，比如系统服务、App 签名那类。
 DOMAIN, ocsp2.apple.com
-DOMAIN, weather-data.apple.com
+
+
 
 
 
@@ -276,11 +277,7 @@ DOMAIN,updates.cdn-apple.com
 DOMAIN,upp.itunes.apple.com
 DOMAIN,valid.apple.com
 DOMAIN,valid.origin-apple.com.akadns.net
-DOMAIN,weather-data.apple.com
 DOMAIN,weather-data.apple.com.akadns.net
-DOMAIN,weather-map.apple.com
-DOMAIN,weather-map2.apple.com
-DOMAIN,weatherkit.apple.com
 DOMAIN,www.apple.com
 DOMAIN,www.apple.com.edgekey.net
 DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net

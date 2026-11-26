@@ -38,12 +38,11 @@ host, apple-finance.query.yahoo.com,Apple
 #苹果公司的推送通知服务（Apple Push Notification service, APNs）的一部分。
 host-suffix, push.apple.com,Apple
 
-#天氣預報正常顯示
-host, weather-analytics-events.apple.com,Apple
-host, dispatcher.is.autonavi.com,Apple
+# - DigiCert 的证书检查服务器。DigiCert 是个发证书的大公司，很多网站、包括苹果的一些服务，证书就是它发的，所以要找它查。
 host, ocsp.digicert.com,Apple
+# - 苹果自己的证书检查服务器，查苹果自己发的证书，比如系统服务、App 签名那类。
 host, ocsp2.apple.com,Apple
-host, weather-data.apple.com,Apple
+
 
 
 
@@ -278,11 +277,7 @@ host,updates.cdn-apple.com,Apple
 host,upp.itunes.apple.com,Apple
 host,valid.apple.com,Apple
 host,valid.origin-apple.com.akadns.net,Apple
-host,weather-data.apple.com,Apple
 host,weather-data.apple.com.akadns.net,Apple
-host,weather-map.apple.com,Apple
-host,weather-map2.apple.com,Apple
-host,weatherkit.apple.com,Apple
 host,www.apple.com,Apple
 host,www.apple.com.edgekey.net,Apple
 host,www.apple.com.edgekey.net.globalredir.akadns.net,Apple

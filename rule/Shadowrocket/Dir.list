@@ -2,6 +2,16 @@
 # 🍎 苹果系统 & App Store
 # ==============================
 
+# 苹果天气数据
+DOMAIN, weather-data.apple.com
+# 苹果天气地图
+DOMAIN, weather-map.apple.com
+DOMAIN, weather-map2.apple.com
+# 苹果天气服务
+DOMAIN, weatherkit.apple.com
+# 苹果天气统计
+DOMAIN, weather-analytics-events.apple.com
+
 # 邮件可以正常使用，这个需要放进direct.list里，除非有可以放行SMTP端口的代理节点。
 DOMAIN-SUFFIX, mail.me.com
 
