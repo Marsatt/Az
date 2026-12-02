@@ -617,25 +617,6 @@ HOST, rlogs.youdao.com
 
 
 # ──────────────────────────────
-# 🗺️ 百度地图 — 追踪埋点
-# ──────────────────────────────
-
-# 百度广告投放 / 广告素材分发系统
-HOST-SUFFIX, h2tcbox.baidu.com
-
-# 百度地图广告 SDK（商业推广联动）
-HOST-SUFFIX, ubixioe.com
-
-
-# ──────────────────────────────
-# 🗺️ 高德地图 — 追踪埋点
-# ──────────────────────────────
-
-# 位置 / 行为埋点上报（苹果地图中国区亦使用）
-HOST-SUFFIX, qchannel01.cn
-
-
-# ──────────────────────────────
 # 📹 SenPlayer — 追踪埋点
 # ──────────────────────────────
 
@@ -733,3 +714,68 @@ HOST-SUFFIX,grok.me
 HOST-SUFFIX,grokipedia.com
 # Grok 功能资源
 HOST-SUFFIX,featureassets.org
+
+
+# 百度地图 + 高德地图去广告（Quantumult X 版）
+# 用法：放到 QX 的 [filter_local] 里，或存为远程分流，策略是 reject
+# 注意：只拦广告 / 统计，不拦地图、导航、公交本身
+# 千万别拦：百度 pms-cdn.bdstatic.com（公交路线靠它）
+# 千万别拦：高德 api.amap.com、restapi.amap.com、autonavi.com、is.autonavi.com
+
+# ========== 百度地图 ==========
+
+# 百度广告投放
+host, ada.baidu.com, reject
+# 百度广告 CDN
+host, adscdn.baidu.com, reject
+# 百度广告位
+host, pos.baidu.com, reject
+# 百度联盟广告
+host, cpro.baidu.com, reject
+# 百度联盟广告静态
+host, cpro.baidustatic.com, reject
+# 百度统计
+host, hm.baidu.com, reject
+# 百度移动广告
+host, mobads.baidu.com, reject
+# 百度移动广告日志
+host, mobads-logs.baidu.com, reject
+# 百度广告
+host, afd.baidu.com, reject
+# 百度广告统计
+host, als.baidu.com, reject
+# 百度移动统计
+host, mtj.baidu.com, reject
+# 百度广告推送
+host, spcode.baidu.com, reject
+# 百度广告联盟
+host, union.baidu.com, reject
+# 第三方广告统计，百度地图日志里出现过
+host, tk.statisticslinks.com, reject
+# 广告 SDK，百度地图日志里出现过
+host, sdk.adx.adwangmai.com, reject
+# 广告效果监测
+host-suffix, miaozhen.com, reject
+# 百度广告 / 追踪，拦了不影响使用
+host, h2tcbox.baidu.com, reject
+# 第三方广告 SDK，优比客思 UBiX，百度地图里集成的广告，收设备信息做广告归因
+host-suffix, ubixioe.com, reject
+# 广告渠道追踪，百度地图日志里出现过，拦了不影响公交
+host-suffix, qchannel01.cn, reject
+# 广告渠道追踪，和上面 qchannel01.cn 同一家
+host-suffix, qchannel03.cn, reject
+
+# ========== 高德地图 ==========
+
+# 高德广告
+host-suffix, optimus-ads.amap.com, reject
+# 高德广告
+host, optimus-ads.amap.com.w.alikunlun.com, reject
+# 高德广告
+host-suffix, adiu.amap.com, reject
+# 高德日志上报
+host-suffix, logs.amap.com, reject
+# 高德日志上报
+host-suffix, dualstack-logs.amap.com, reject
+# 高德广告页
+host-suffix, page.amap.com, reject

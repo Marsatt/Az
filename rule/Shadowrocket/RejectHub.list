@@ -617,25 +617,6 @@ DOMAIN, rlogs.youdao.com
 
 
 # ──────────────────────────────
-# 🗺️ 百度地图 — 追踪埋点
-# ──────────────────────────────
-
-# 百度广告投放 / 广告素材分发系统
-DOMAIN-SUFFIX, h2tcbox.baidu.com
-
-# 百度地图广告 SDK（商业推广联动）
-DOMAIN-SUFFIX, ubixioe.com
-
-
-# ──────────────────────────────
-# 🗺️ 高德地图 — 追踪埋点
-# ──────────────────────────────
-
-# 位置 / 行为埋点上报（苹果地图中国区亦使用）
-DOMAIN-SUFFIX, qchannel01.cn
-
-
-# ──────────────────────────────
 # 📹 SenPlayer — 追踪埋点
 # ──────────────────────────────
 
@@ -733,3 +714,68 @@ DOMAIN-SUFFIX,grok.me
 DOMAIN-SUFFIX,grokipedia.com
 # Grok 功能资源
 DOMAIN-SUFFIX,featureassets.org
+
+
+# 百度地图 + 高德地图去广告（合理版）
+# 用法：Shadowrocket 里把这份 list 指派给 REJECT 组
+# 注意：只拦广告 / 统计，不拦地图、导航、公交本身
+# 千万别拦：百度 pms-cdn.bdstatic.com（公交路线靠它，拦了公交刷不出，2026-11-03 已验证）
+# 千万别拦：高德 api.amap.com、restapi.amap.com、autonavi.com、is.autonavi.com（地图底图和定位靠它们）
+
+# ========== 百度地图 ==========
+
+# 百度广告投放
+DOMAIN,ada.baidu.com
+# 百度广告 CDN
+DOMAIN,adscdn.baidu.com
+# 百度广告位
+DOMAIN,pos.baidu.com
+# 百度联盟广告
+DOMAIN,cpro.baidu.com
+# 百度联盟广告静态
+DOMAIN,cpro.baidustatic.com
+# 百度统计
+DOMAIN,hm.baidu.com
+# 百度移动广告
+DOMAIN,mobads.baidu.com
+# 百度移动广告日志
+DOMAIN,mobads-logs.baidu.com
+# 百度广告
+DOMAIN,afd.baidu.com
+# 百度广告统计
+DOMAIN,als.baidu.com
+# 百度移动统计
+DOMAIN,mtj.baidu.com
+# 百度广告推送
+DOMAIN,spcode.baidu.com
+# 百度广告联盟
+DOMAIN,union.baidu.com
+# 第三方广告统计，百度地图日志里出现过
+DOMAIN,tk.statisticslinks.com
+# 广告 SDK，百度地图日志里出现过
+DOMAIN,sdk.adx.adwangmai.com
+# 广告效果监测
+DOMAIN-SUFFIX,miaozhen.com
+# 百度广告 / 追踪，拦了不影响使用
+DOMAIN,h2tcbox.baidu.com
+# 第三方广告 SDK，优比客思 UBiX，百度地图里集成的广告，收设备信息做广告归因
+DOMAIN-SUFFIX,ubixioe.com
+# 广告渠道追踪，百度地图日志里出现过，拦了不影响公交
+DOMAIN-SUFFIX,qchannel01.cn
+# 广告渠道追踪，和上面 qchannel01.cn 同一家
+DOMAIN-SUFFIX,qchannel03.cn
+
+# ========== 高德地图 ==========
+
+# 高德广告
+DOMAIN-SUFFIX,optimus-ads.amap.com
+# 高德广告
+DOMAIN,optimus-ads.amap.com.w.alikunlun.com
+# 高德广告
+DOMAIN-SUFFIX,adiu.amap.com
+# 高德日志上报
+DOMAIN-SUFFIX,logs.amap.com
+# 高德日志上报
+DOMAIN-SUFFIX,dualstack-logs.amap.com
+# 高德广告页
+DOMAIN-SUFFIX,page.amap.com
