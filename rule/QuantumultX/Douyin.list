@@ -1,3 +1,6 @@
+# 抖音商城
+HOST-WILDCARD, *-normal-gl2.*.com
+
 # 抖音风控验证服务
 HOST,verify.snssdk.com
 
@@ -211,11 +214,7 @@ HOST, dyapi.phpnbw.com
 # 关联 ChinaMax.list
 HOST-SUFFIX, livehwc3.cn
 
-# 即梦AI
-HOST, jimeng.jianying.com
-HOST, lf3-lv-buz.vlabstatic.com
-HOST-SUFFIX, byteacctimg.com
-HOST-SUFFIX, vlabvod.com
+
 
 
 ## 直播录制需要网址

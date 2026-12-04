@@ -1,3 +1,6 @@
+# 抖音商城
+DOMAIN-WILDCARD, *-normal-gl2.*.com
+
 # 抖音风控验证服务
 DOMAIN,verify.snssdk.com
 
@@ -211,11 +214,7 @@ DOMAIN, dyapi.phpnbw.com
 # 关联 ChinaMax.list
 DOMAIN-SUFFIX, livehwc3.cn
 
-# 即梦AI
-DOMAIN, jimeng.jianying.com
-DOMAIN, lf3-lv-buz.vlabstatic.com
-DOMAIN-SUFFIX, byteacctimg.com
-DOMAIN-SUFFIX, vlabvod.com
+
 
 
 ## 直播录制需要网址

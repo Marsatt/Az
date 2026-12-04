@@ -381,6 +381,9 @@ DOMAIN-SUFFIX, bytegecko.com
 # ──────────────────────────────
 # 抖音
 
+# 第三方边缘 CDN，非字节亲生，抖音/头条视频节点
+DOMAIN-SUFFIX, wmzfylgdsz.com
+
 # 抖音/字节内部服务域名（含所有子节点），用于长连接推送、行为埋点、性能监控及配置下发
 DOMAIN-SUFFIX, shenzhyu.work
 
