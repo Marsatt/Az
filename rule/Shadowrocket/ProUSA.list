@@ -569,6 +569,12 @@ DOMAIN, images.unsplash.com
 # 🛍️ 购物 / 其他
 # ==============================
 
+# wallhaven免费壁纸网站
+DOMAIN, pro.fontawesome.com
+DOMAIN, cdnjs.cloudflare.com
+DOMAIN-SUFFIX, whvn.cc
+DOMAIN-SUFFIX, wallhaven.cc
+
 # 跳转链接聚合工具
 DOMAIN-SUFFIX, link.me
 

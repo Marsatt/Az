@@ -569,6 +569,12 @@ HOST, images.unsplash.com
 # 🛍️ 购物 / 其他
 # ==============================
 
+# wallhaven免费壁纸网站
+HOST, pro.fontawesome.com
+HOST, cdnjs.cloudflare.com
+HOST-SUFFIX, whvn.cc
+HOST-SUFFIX, wallhaven.cc
+
 # 跳转链接聚合工具
 HOST-SUFFIX, link.me
 

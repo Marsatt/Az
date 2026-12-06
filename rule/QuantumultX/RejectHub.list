@@ -381,6 +381,9 @@ HOST-SUFFIX, bytegecko.com
 # ──────────────────────────────
 # 抖音
 
+HOST-SUFFIX, ankltoken.com
+HOST-SUFFIX, ctydoh.cn
+
 # 第三方边缘 CDN，非字节亲生，抖音/头条视频节点
 HOST-SUFFIX, wmzfylgdsz.com
 
