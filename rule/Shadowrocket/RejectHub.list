@@ -341,6 +341,15 @@ DOMAIN-SUFFIX, bytedance.com
 # ──────────────────────────────
 # TikTok
 
+# TikTok 内置 HTTP-DNS 服务器（Google Cloud 纯 IP，防绕过代理 DNS）
+IP-CIDR, 34.102.215.99/32,no-resolve
+
+# Airbnb 官网（TikTok 信息流广告落地页预加载，按需决定是否拦截）
+DOMAIN-SUFFIX, airbnb.com
+
+# Singular 移动广告展示与点击归因追踪短链（日志命中 i.sng.link，2 次）
+DOMAIN-SUFFIX, sng.link
+
 # TikTok / 抖音国际版 Pitaya ClientAI 资源 CDN（AI特效、功能插件包、资源下载）
 DOMAIN, lf19-pkgcdn.pitaya-clientai.com
 
