@@ -569,6 +569,17 @@ DOMAIN, images.unsplash.com
 # 🛍️ 购物 / 其他
 # ==============================
 
+# Proton 邮箱/账号（登录、收件、验证邮件）
+DOMAIN-SUFFIX,proton.me
+# Proton 旧邮箱域名
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,protonmail.ch
+# Proton 短域名（pm.me 邮箱地址）
+DOMAIN-SUFFIX,pm.me
+# Proton VPN 官网和状态页
+DOMAIN-SUFFIX,protonvpn.com
+DOMAIN-SUFFIX,protonstatus.com
+
 # wallhaven免费壁纸网站
 DOMAIN, pro.fontawesome.com
 DOMAIN, cdnjs.cloudflare.com

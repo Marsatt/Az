@@ -390,6 +390,15 @@ HOST-SUFFIX, bytegecko.com
 # ──────────────────────────────
 # 抖音
 
+# PCDN 节点，江西节点技术，借上传带宽用，拦了走普通 CDN 回落
+HOST-SUFFIX, pkoplink.com
+
+# 朝夕光年游戏验签，抖音小游戏用
+HOST-SUFFIX, dailygn.com
+
+# 物联网中心，火山引擎 IoT，智能设备上报 / 远程控制用，拦了那个设备会断线
+HOST-SUFFIX, plovercrest.com
+
 HOST-SUFFIX, ankltoken.com
 HOST-SUFFIX, ctydoh.cn
 
